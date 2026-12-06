@@ -46,6 +46,9 @@ h1,h2{font-family:var(--heading);font-weight:900;line-height:.95;letter-spacing:
 .rating strong{font-size:1.35rem;color:var(--ink);letter-spacing:-.05em}
 .rating strong span,.source-band strong span{font-size:.83em;color:var(--accent);text-shadow:0 0 1px var(--ink)}
 .green .rating strong span,.green .review-stars,.green .source-band strong span{color:#4c651f}
+.review-preview{display:grid;gap:3px;margin-top:12px;max-width:42ch;line-height:1.45;font-size:.78rem;font-weight:700;color:var(--muted)}
+.review-preview span{color:var(--ink);font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em}
+.review-preview:hover{text-decoration:underline;text-underline-offset:3px}
 .hero-photo{min-width:0;min-height:100%;position:relative;background:var(--soft);overflow:hidden;display:block;isolation:isolate}
 .hero-photo img{position:absolute;inset:0;transition:transform .36s;object-position:center 45%}
 .hero-photo:hover img{transform:scale(1.025)}
